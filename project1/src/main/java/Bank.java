@@ -1,6 +1,7 @@
 public class Bank {
-    int balance = 0;
+    double balance = 0;
     String name = "";
+    final double INTEREST_RATE = 1.03;
 
     public Bank(int initialBalance, String usersName) {
         balance = initialBalance;
@@ -28,6 +29,13 @@ public class Bank {
 
     private boolean checkUserHasBalance(int amountToSpend) {
         return amountToSpend > balance;
+    }
+
+    public void addInterest() {
+        double balanceAfterInterest = balance * INTEREST_RATE;
+        balance = Math.round(balanceAfterInterest * 100.0) / 100.0;
+
+        System.out.println("Balance after added interest: " + balance);
     }
 }
 

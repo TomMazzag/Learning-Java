@@ -11,5 +11,7 @@ public class Main {
 
         usersBank.spend(20);
 
+        System.out.println("\nNew year adding interest");
+        usersBank.addInterest();
     }
 }

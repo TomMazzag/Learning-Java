@@ -2,7 +2,16 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/javaProj1.iml" filepath="$PROJECT_DIR$/javaProj1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/IdeaProjects.javaProj1.iml" filepath="$PROJECT_DIR$/.idea/modules/IdeaProjects.javaProj1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/javaProj1.iml" filepath="$PROJECT_DIR$/.idea/modules/javaProj1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project1/javaProj1.project1.iml" filepath="$PROJECT_DIR$/.idea/modules/project1/javaProj1.project1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project1/javaProj1.project1.main.iml" filepath="$PROJECT_DIR$/.idea/modules/project1/javaProj1.project1.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project1/javaProj1.project1.test.iml" filepath="$PROJECT_DIR$/.idea/modules/project1/javaProj1.project1.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project2/javaProj1.project2.iml" filepath="$PROJECT_DIR$/.idea/modules/project2/javaProj1.project2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project2/javaProj1.project2.main.iml" filepath="$PROJECT_DIR$/.idea/modules/project2/javaProj1.project2.main.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project2/javaProj1.project2.test.iml" filepath="$PROJECT_DIR$/.idea/modules/project2/javaProj1.project2.test.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project1.iml" filepath="$PROJECT_DIR$/.idea/modules/project1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/modules/project2.iml" filepath="$PROJECT_DIR$/.idea/modules/project2.iml" />
     </modules>
   </component>
 </project>
