@@ -4,7 +4,7 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        new MathMethod();
+        new StringMethods().main();
 
         String item;
         double price;
