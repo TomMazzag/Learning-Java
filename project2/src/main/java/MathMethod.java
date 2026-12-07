@@ -21,4 +21,16 @@ public class MathMethod {
     public static double hypotenuse(double a, double b) {
         return Math.sqrt(Math.pow(a, 2) + Math.pow(b, 2));
     }
+
+    // varargs used here to pass a dynamic amount of double values into this method
+    // This method can actually accept no arguments though
+    static double average(double... numbers) {
+        double sum = 0;
+
+        for (double number : numbers) {
+            sum += number;
+        }
+
+        return sum / numbers.length;
+    }
 }

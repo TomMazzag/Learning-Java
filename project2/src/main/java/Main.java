@@ -7,6 +7,8 @@ public class Main {
         String[] names = {"test", "tom"};
         ForLoops.stopIfNameInArray(names, "tom");
 
+        TwoDimensionalArray.printTwoDimensionalArray();
+
         String item;
         double price;
         int quantity;
