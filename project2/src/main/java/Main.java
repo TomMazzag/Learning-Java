@@ -4,7 +4,8 @@ public class Main {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
-        new StringMethods().main();
+        String[] names = {"test", "tom"};
+        ForLoops.stopIfNameInArray(names, "tom");
 
         String item;
         double price;
