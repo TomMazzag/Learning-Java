@@ -1,9 +1,10 @@
 public class Car {
-    String make;
-    String model;
-    String variant;
+    private String make;
+    private String model;
+    private String variant;
     private double price;
     private static int carsCreatedCount;
+    private Engine engine;
 
     public Car(String make, String model) {
         this(make, model, "");
@@ -45,5 +46,9 @@ public class Car {
 
     static void logCarsCreated() {
         System.out.printf("Total cars created: %d", carsCreatedCount);
+    }
+
+    public void setEngine(int cylinders) {
+        this.engine = new Engine(cylinders);
     }
 }

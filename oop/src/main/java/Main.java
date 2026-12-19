@@ -1,3 +1,6 @@
+import java.util.Locale;
+import java.util.Scanner;
+
 public class Main {
     public static void main(String[] args) {
         System.out.println("Running main method");
@@ -20,5 +23,33 @@ public class Main {
 
         Ferrari gto = new Ferrari("250", "GTO");
         gto.activateLaunchControl();
+        gto.setEngine(12);
+
+//        runtimePolymorphism();
+
+        dealership.addCar(gto);
+        System.out.println();
+        dealership.logMostRecentVehicle();
+    }
+
+    /***
+     * Animal can be of anytime that extends it
+     * Example below takes an input of dog or cat and assigns it to animal
+     */
+    static void runtimePolymorphism() {
+        Scanner scanner = new Scanner(System.in);
+        Animal animal;
+
+        System.out.print("Pick dog or bird: ");
+        String choice = scanner.next();
+
+        if (choice.equalsIgnoreCase("dog")) {
+            animal = new Dog("Cockapoo");
+            animal.move();
+        }
+        else if (choice.equalsIgnoreCase("bird")) {
+            animal = new Bird("Robin");
+            animal.move();
+        }
     }
 }
