@@ -5,6 +5,9 @@
       <module name="javaProj1.oop" target="21" />
       <module name="javaProj1.oop.main" target="21" />
       <module name="javaProj1.oop.test" target="21" />
+      <module name="javaProj1.project-4" target="21" />
+      <module name="javaProj1.project-4.main" target="21" />
+      <module name="javaProj1.project-4.test" target="21" />
       <module name="javaProj1.project1" target="21" />
       <module name="javaProj1.project1.main" target="21" />
       <module name="javaProj1.project1.test" target="21" />

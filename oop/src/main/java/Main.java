@@ -30,6 +30,8 @@ public class Main {
         dealership.addCar(gto);
         System.out.println();
         dealership.logMostRecentVehicle();
+
+//        ExceptionHandler.catchException();
     }
 
     /***
